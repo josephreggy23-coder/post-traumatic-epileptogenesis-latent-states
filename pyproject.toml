@@ -46,8 +46,8 @@ dev = [
 tbi-analyze = "tbi_markov.dataset:main"
 
 [project.urls]
-Repository = "https://github.com/josephreggy23-coder/Latent-Period-Epileptogenesis-Assessment-Via-Markov-Modeling"
-Changelog = "https://github.com/josephreggy23-coder/Latent-Period-Epileptogenesis-Assessment-Via-Markov-Modeling/blob/main/CHANGELOG.md"
+Repository = "https://github.com/josephreggy23-coder/tbi-latent-states"
+Changelog = "https://github.com/josephreggy23-coder/tbi-latent-states/blob/main/CHANGELOG.md"
 
 [tool.setuptools.packages.find]
 where = ["src"]

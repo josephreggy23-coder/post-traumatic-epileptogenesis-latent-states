@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/josephreggy23-coder/Latent-Period-Epileptogenesis-Assessment-Via-Markov-Modeling/actions/workflows/ci.yml"><img src="https://github.com/josephreggy23-coder/Latent-Period-Epileptogenesis-Assessment-Via-Markov-Modeling/actions/workflows/ci.yml/badge.svg" alt="Continuous integration"></a>
+  <a href="https://github.com/josephreggy23-coder/tbi-latent-states/actions/workflows/ci.yml"><img src="https://github.com/josephreggy23-coder/tbi-latent-states/actions/workflows/ci.yml/badge.svg" alt="Continuous integration"></a>
   <img src="https://img.shields.io/badge/Python-3.10--3.13-3776AB?logo=python&amp;logoColor=white" alt="Python 3.10 through 3.13">
   <img src="https://img.shields.io/badge/implemented-Gaussian%20HMM-0F766E" alt="Gaussian HMM implemented">
   <img src="https://img.shields.io/badge/implemented-elastic--net%20baseline-0F766E" alt="Elastic-net baseline implemented">
@@ -175,8 +175,8 @@ agreement. Full numbers: [`results/TBI_MODEL_RESULTS.md`](results/TBI_MODEL_RESU
 ## Reproduction
 
 ```bash
-git clone https://github.com/josephreggy23-coder/Latent-Period-Epileptogenesis-Assessment-Via-Markov-Modeling.git
-cd Latent-Period-Epileptogenesis-Assessment-Via-Markov-Modeling
+git clone https://github.com/josephreggy23-coder/tbi-latent-states.git
+cd tbi-latent-states
 python -m venv .venv
 source .venv/bin/activate  # Windows PowerShell: .venv\Scripts\Activate.ps1
 python -m pip install -e ".[dev]"
