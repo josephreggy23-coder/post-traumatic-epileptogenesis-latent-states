@@ -1,3 +1,6 @@
+<!-- umbrella-banner -->
+<p align="center"><img src=".github/banner.png" alt="Latent-Period Epileptogenesis: predict track" width="100%"></p>
+
 <h1 align="center">Latent-Period Epileptogenesis Assessment</h1>
 
 <p align="center">
