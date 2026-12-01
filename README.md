@@ -1,5 +1,6 @@
 <!-- umbrella-banner -->
-<p align="center"><img src=".github/banner.png" alt="Latent-Period Epileptogenesis: predict track" width="100%"></p>
+<p align="center"><img src=".github/banner.png" alt="Latent Neural States of Post-Traumatic Epileptogenesis in Larval Zebrafish" width="100%"><br><sub>Banner: EEG recording photo by Laurens R. Krol, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and desaturated.</sub></p>
+<!-- /umbrella-banner -->
 
 <h1 align="center">Latent-Period Epileptogenesis Assessment</h1>
 
