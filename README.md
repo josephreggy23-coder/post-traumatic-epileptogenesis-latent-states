@@ -2,12 +2,6 @@
 <p align="center"><img src=".github/banner-figure.png" alt="Latent Neural States of Post-Traumatic Epileptogenesis in Larval Zebrafish" width="100%"></p>
 <!-- /umbrella-banner -->
 
-<!-- /umbrella-banner -->
-
-<!-- /umbrella-banner -->
-
-<!-- /umbrella-banner -->
-
 <h1 align="center">Latent-Period Epileptogenesis Assessment</h1>
 
 <p align="center">
